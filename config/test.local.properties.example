@@ -1,0 +1,8 @@
+# Skopíruj ako test.local.properties. Tento názov je v .gitignore.
+# Nahraď účtom z vlastného pracovného priestoru, napr. php bin/fixtures.php create.
+# test.email=student-zo-svojho-workspace@example.test
+# test.password=SEM_VLOZ_HESLO_Z_FIXTURES
+# Vo Windows použi v properties lomky / (spätné lomky sú escape znaky).
+# app.path=C:/projekty/TestLabShopAndroid/app/build/outputs/apk/debug/app-debug.apk
+# app.base.url=https://tvoja-domena.sk/testlab/
+# device.udid=emulator-5554

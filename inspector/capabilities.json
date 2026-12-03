@@ -1,0 +1,9 @@
+{
+  "platformName": "Android",
+  "appium:automationName": "UiAutomator2",
+  "appium:udid": "emulator-5554",
+  "appium:appPackage": "sk.testlab.shop",
+  "appium:appActivity": "sk.testlab.shop.ui.MainActivity",
+  "appium:noReset": true,
+  "appium:newCommandTimeout": 120
+}
